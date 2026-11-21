@@ -5,7 +5,7 @@ Public Android APK downloads for Imperial Runner.
 
 **[Download the latest Android APK (ImperialRunner.apk)](https://github.com/njmein-alt/imperial-runner-downloads/releases/download/android-performance-21-2026-10-23/ImperialRunner.apk)**
 
-This link always points to the newest build (currently build 137, about 788 MB).
+This link always points to the newest build (currently build 138, about 790 MB).
 Release notes and checksums are on the
 [release page](https://github.com/njmein-alt/imperial-runner-downloads/releases/tag/android-performance-21-2026-10-23).
 
